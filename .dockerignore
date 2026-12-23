@@ -1,0 +1,15 @@
+**
+!backend/
+!backend/*.go
+!backend/go.mod
+!backend/go.sum
+!frontend/
+!frontend/src/
+!frontend/src/**
+!frontend/public/
+!frontend/public/**
+!frontend/index.html
+!frontend/*.json
+!frontend/vite.config.ts
+!nginx/
+!nginx/default.conf
